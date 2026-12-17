@@ -1,0 +1,4 @@
+import { motion } from 'framer-motion';
+import { Plus, Star } from 'lucide-react';
+import { useCart } from '../context/CartContext';
+export default function ProductCard({product}){const {addToCart}=useCart();return <motion.article className="product-card" whileHover={{y:-7}} transition={{duration:.2}}><div className="product-image"><img src={product.imageUrl} alt={product.name}/><span className="category-tag">{product.categoryName}</span></div><div className="product-info"><div className="product-title-row"><h3>{product.name}</h3><span className="rating"><Star size={14} fill="currentColor"/> {product.rating || '4.8'}</span></div><p>{product.description}</p><div className="product-bottom"><strong>{product.price.toFixed(2)} EGP</strong><button className="add-btn" onClick={()=>addToCart(product)} aria-label={`Add ${product.name} to cart`}><Plus size={19}/></button></div></div></motion.article>}

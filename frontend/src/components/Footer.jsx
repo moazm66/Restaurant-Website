@@ -1,0 +1,2 @@
+import { Link } from 'react-router-dom';
+export default function Footer(){return <footer className="footer"><div><Link className="brand footer-brand" to="/">Taste<span>Hub.</span></Link><p>Good food, good mood. Freshly made, happily served.</p></div><div className="footer-links"><Link to="/menu">Explore menu</Link><Link to="/about">Our story</Link><Link to="/contact">Contact</Link></div><small>© {new Date().getFullYear()} TasteHub. Made with love.</small></footer>}
